@@ -1,4 +1,4 @@
-# theme-vinahentai
+# theme-vina
 
 Package Composer **`nqt/theme-vinahentai`**: theme giao diện VinaHentai cho Laravel 13.
 
